@@ -1,5 +1,5 @@
 # 💫 About Me:
-- 🎓 Final-year B.Tech CSE student at **Heritage Institute of Technology, Kolkata** (Graduating Jun 2026)<br>- 💼 Freelance Frontend Developer | Actively seeking **Full-Time / Associate Software Engineer** roles<br>- 🌐 Passionate about building **responsive, AI-powered, and scalable web applications**<br>- 🔐 Completed a **Cybersecurity Internship at Euphoria Genx**, working on a real-world trading app<br>- 🧠 Strong interest in **React.js, TypeScript, Node.js, and Firebase**<br>- 🤝 Experienced in **team collaboration, security practices, and real-world development workflows**<br>- 📍 Based in **Kolkata, India** | Open to remote & on-site opportunities
+- 🎓B.Tech complete in Computer Science and Engineering department at **Heritage Institute of Technology, Kolkata** (Graduating Jun 2026)<br>- 💼 Freelance Frontend Developer | Actively seeking **Full-Time / Associate Software Engineer** roles<br>- 🌐 Passionate about building **responsive, AI-powered, and scalable web applications**<br>- 🔐 Completed a **Cybersecurity Internship at Euphoria Genx**, working on a real-world trading app<br>- 🧠 Strong interest in **React.js, TypeScript, Node.js, and Firebase**<br>- 🤝 Experienced in **team collaboration, security practices, and real-world development workflows**<br>- 📍 Based in **Kolkata, India** | Open to remote & on-site opportunities
 
 
 ## 🌐 Socials:
